@@ -10,6 +10,7 @@ My research is based on social media trust, deception, and mental health — and
 
 ## Portfolio
 
+- **[Application Deadline Tracker](https://github.com/muslimahayusuff-alt/application-deadline-tracker)** — a small Python tool I use to track my own application deadlines, statuses, and next steps (13 tests)
 - **[Data Analytics Case Studies](https://github.com/muslimahayusuff-alt/data-analytics-case-studies)** — three case studies: discounting and retail margin, drivers of customer satisfaction (best-subset regression), and monthly sales forecasting with uncertainty intervals
 - **[Python Case Study Exploration](https://github.com/muslimahayusuff-alt/python-case-study-exploration)** — Python for data analytics, organized by topic
 - **[Regression Case Study Exploration](https://github.com/muslimahayusuff-alt/regression-case-study-exploration)** — applied regression in R, organized by topic
