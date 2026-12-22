@@ -1,22 +1,29 @@
 # Muslimah Yusuff
 
-MS in Data Analytics candidate, University of Houston–Downtown (expected May 2027) · MS in Communication, University of Tennessee, Knoxville
+MS in Data Analytics candidate, University of Houston–Downtown (expected May 2027)
 
-My research is based on social media trust, deception, and mental health — and how social media companies can better create systems to protect both consumers and businesses using their platforms. A central question in my work is whether firms using AI can look out for consumers and employees, earn trust, and still profit; surveillance and dynamic pricing are my test case.
+Python · SQL · R · Tableau · Statistical modelling
 
-## Current research
+Data analytics portfolio focused on turning business questions into measurable decisions: profitability, customer experience, and demand planning. The case studies below use teaching datasets, with reproducible methods, defined KPIs and recommendations grounded in the evidence.
 
-- **[Fake Profile Detection Research](https://github.com/muslimahayusuff-alt/fake-profile-detection-research)** — master's thesis (Spring 2027, advisor Dr. Kendra Mhoon): multimodal detection of fake social media profiles, with an application to sextortion prevention. Proposal stage; design, data plan, and ethics safeguards documented in the repo.
+## Featured data analytics case studies
 
-## Portfolio
+- **[Retail profitability and discount policy](https://github.com/muslimahayusuff-alt/data-analytics-case-studies/tree/main/01-superstore-discount-profit)**: tracked recorded profit margin, order value and profit per order; identified categories for a targeted discount-policy pilot.
+- **[Customer satisfaction and investment priorities](https://github.com/muslimahayusuff-alt/data-analytics-case-studies/tree/main/02-customer-satisfaction-regression)**: compared performance ratings and satisfaction, with a recommendation to test improvements in account management and complaint resolution.
+- **[Revenue forecasting and planning](https://github.com/muslimahayusuff-alt/data-analytics-case-studies/tree/main/03-retail-sales-forecasting)**: compared forecasts by dollar errors and bias; set out a base revenue plan with uncertainty.
 
-- **[Application Deadline Tracker](https://github.com/muslimahayusuff-alt/application-deadline-tracker)** — a small Python tool I use to track my own application deadlines, statuses, and next steps (13 tests)
-- **[Data Analytics Case Studies](https://github.com/muslimahayusuff-alt/data-analytics-case-studies)** — three case studies: discounting and retail margin, drivers of customer satisfaction (best-subset regression), and monthly sales forecasting with uncertainty intervals
-- **[Python Case Study Exploration](https://github.com/muslimahayusuff-alt/python-case-study-exploration)** — Python for data analytics, organized by topic
-- **[Regression Case Study Exploration](https://github.com/muslimahayusuff-alt/regression-case-study-exploration)** — applied regression in R, organized by topic
+## Research
 
-## Background
+- **[Fake Profile Detection Research](https://github.com/muslimahayusuff-alt/fake-profile-detection-research)** — master's thesis (Spring 2027, advisor Dr. Kendra Mhoon): multimodal detection of fake social media profiles for sextortion prevention. Proposal stage; no results yet.
 
-- Brand strategy experience in Nigeria (Ogilvy), working with global brands on communication strategy and product launches
-- Research interests: platform trust and deception, self-presentation and social comparison, surveillance capitalism and algorithmic inequality, privacy regulation
-- Portfolio: https://muslimahyusuff.myportfolio.com/
+## Other projects and coursework
+
+- **[Application Deadline Tracker](https://github.com/muslimahayusuff-alt/application-deadline-tracker)** — Python application tracker (13 tests)
+- **[Python Case Study Exploration](https://github.com/muslimahayusuff-alt/python-case-study-exploration)** — Python coursework, organized by topic
+- **[Regression Case Study Exploration](https://github.com/muslimahayusuff-alt/regression-case-study-exploration)** — applied regression coursework in R
+
+## Related communication and research work
+
+- MA in Communication, University of Tennessee, Knoxville; brand strategy experience in Nigeria (Ogilvy)
+- Research interests: platform trust, deception, self-presentation, privacy, and consumer protection
+- Communications portfolio: https://muslimahayusuff.myportfolio.com/
