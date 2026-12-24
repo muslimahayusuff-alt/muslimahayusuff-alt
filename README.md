@@ -24,6 +24,6 @@ Data analytics portfolio focused on turning business questions into measurable d
 
 ## Related communication and research work
 
-- MA in Communication, University of Tennessee, Knoxville; brand strategy experience in Nigeria (Ogilvy)
+- MS in Communication, University of Tennessee, Knoxville; brand strategy experience in Nigeria (Ogilvy)
 - Research interests: platform trust, deception, self-presentation, privacy, and consumer protection
 - Communications portfolio: https://muslimahayusuff.myportfolio.com/
